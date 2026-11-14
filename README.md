@@ -30,6 +30,6 @@ The collection scripts call the OpenFEC API. Copy `.env.example` to `.env` and a
 
 ## Terms of use
 
-The compilation, derived variables, and documentation are released under CC BY 4.0. Copyright in the campaign material remains with its authors. To request removal of material you hold rights to, use the contact form on the Dataverse record.
+The code in this repository is MIT licensed (see `LICENSE`). The compilation, derived variables, and documentation are released under CC BY 4.0. Copyright in the campaign material remains with its authors. To request removal of material you hold rights to, use the contact form on the Dataverse record.
 
 Please cite the dataset as shown on its Dataverse page.
