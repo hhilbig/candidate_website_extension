@@ -2,9 +2,11 @@
 
 This repository contains the code for the dataset "U.S. House (2018–2026) and Senate (2002–2026) Candidate Websites" (Hanno Hilbig). The dataset holds the text of campaign websites of Democratic and Republican candidates. It extends the House corpus of Di Tella, Kotti, Le Pennec, and Pons (2025; ICPSR 226001) through 2026 and adds Senate candidates from 2002.
 
-The data are on Harvard Dataverse: https://doi.org/10.7910/DVN/BZ2JRS (version 5.0, November 2026). Coverage and validation results are at https://www.hannohilbig.com/candidatewebsites/.
+The data are on Harvard Dataverse: https://doi.org/10.7910/DVN/BZ2JRS (version 6.0, December 2026). Coverage and validation results are at https://www.hannohilbig.com/candidatewebsites/.
 
-Version 5.0 covers 18,697 candidate-years from FEC records. For 9,074 of them the data hold website text, 896,487 pages in total. Pages for 2002–2024 come from the Internet Archive. For 2026, they come from the Internet Archive and from copies the project made of the campaign websites between September 14 and November 5, 2026. Six further files hold issue statements, biography facts, and endorsements extracted from the pages with language models.
+Version 6.0 covers 18,697 candidate-years from FEC records. For 9,074 of them the data hold website text, 896,487 pages in total. Pages for 2002–2024 come from the Internet Archive. For 2026, they come from the Internet Archive and from copies the project made of the campaign websites between September 14 and November 5, 2026. Six further files hold issue statements, biography facts, and endorsements extracted from the pages with language models.
+
+The documentation and build scripts in this repository are those of version 5.0. Version 6.0 removes the biography field `public_service_experience` and reports a check of the extracted records by a human coder; its documentation is on Dataverse and the project page.
 
 Download the data from Dataverse. This repository does not include the data or the intermediate files from collection, so most scripts will not run on their own.
 
